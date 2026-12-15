@@ -1,0 +1,28 @@
+{
+  "app": "kids-study-checklist",
+  "version": 2,
+  "kid": {
+    "id": "junhyung",
+    "name": "김준형"
+  },
+  "items": [
+    {
+      "id": "eng_hw",
+      "name": "영어숙제"
+    },
+    {
+      "id": "math",
+      "name": "왕수학 문제집 풀이"
+    },
+    {
+      "id": "eng_read",
+      "name": "영어책 리딩 (5권)"
+    },
+    {
+      "id": "kor_read",
+      "name": "한글책 읽기 (30분)"
+    }
+  ],
+  "records": {},
+  "updatedAt": null
+}
