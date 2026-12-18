@@ -21,8 +21,12 @@
     {
       "id": "kor_read",
       "name": "한글책 읽기 (30분)"
+    },
+    {
+      "id": "tmxsnb9dh",
+      "name": "단어"
     }
   ],
   "records": {},
-  "updatedAt": "2026-12-18T07:06:10.530Z"
+  "updatedAt": "2026-12-18T07:07:16.662Z"
 }
